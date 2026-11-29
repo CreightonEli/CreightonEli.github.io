@@ -30,3 +30,15 @@
     0%, 100% { opacity: 1; }
     50% { opacity: 0; }
 }
+
+// nav menu open
+@keyframes fade-in {
+    from {
+        transform: translateY(-8px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

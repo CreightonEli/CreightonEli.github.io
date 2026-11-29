@@ -18,11 +18,13 @@ import sillySoundAppLogo from '../assets/projects/silly-sound-app/sillySoundAppL
 import iatvLogo from '../assets/projects/iatv/iatvLogo.png'
 import blackjackLogo from '../assets/projects/blackjack/blackjackLogo.png'
 import terminalSweeperLogo from '../assets/projects/terminal-sweeper/terminalSweeperLogo.png'
+import nullflixLogo from '../assets/projects/nullflix/nullflixLogo.png'
 
 // banner imports
 import sillySoundAppBanner from '../assets/projects/silly-sound-app/sillySoundAppBanner.png'
 import iatvBanner from '../assets/projects/iatv/iatvBanner.png'
 import terminalSweeperBanner from '../assets/projects/terminal-sweeper/terminalSweeperBanner.png'
+import nullflixBanner from '../assets/projects/nullflix/nullflixBanner.png'
 
 // markdown file imports
 import qrCodeComponentMarkdown from '../content/qrCodeComponent.md?raw'
@@ -282,8 +284,8 @@ const projects = [
     start_date: '2025',
     end_date: 'Present',
     summary: "I saw someone build a similar project and wanted to try it myself. I used this as a learning opportunity to practice my React skills. I also wanted to try out Vite as a build tool, which I found to be very fast and efficient.",
-    banner_url: 'https://raw.githubusercontent.com/CreightonEli/notflix/main/src/assets/horizontal.png',
-    favicon_url: 'https://github.com/CreightonEli/notflix/blob/main/src/assets/logo_small_shadow.png?raw=true',
+    banner_url: nullflixBanner,
+    favicon_url: nullflixLogo,
     article_markdown: nullflixMarkdown,
     github_url: 'https://github.com/CreightonEli/notflix',
     live_site_url: 'https://nullflix.vercel.app/',

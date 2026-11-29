@@ -11,7 +11,7 @@ function Projects() {
       <section>
         <div className="page-title">
           <h1>Projects</h1>
-          <p>This is the projects page.</p>
+          <p>See what I've been working on.</p>
         </div>
         <div className="project-controls">
           <div className="project-filters" role="group" aria-label="Filter projects">

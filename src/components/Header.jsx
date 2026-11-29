@@ -1,6 +1,6 @@
 // Nav bar for the website
 import { Link } from 'react-router-dom';
-import { SunIcon, MoonIcon, DesktopIcon } from '@phosphor-icons/react';
+import { SunIcon, MoonIcon, DesktopIcon, ListIcon, XIcon } from '@phosphor-icons/react';
 import { useState, useEffect } from 'react';
 import logoSrc from '../assets/branding/logo.gif'
 
@@ -13,6 +13,7 @@ const THEME_ICONS = {
 };
 
 function Header() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [theme, setTheme] = useState(() => {
     const savedTheme = localStorage.getItem('theme');
     return MODES.includes(savedTheme) ? savedTheme : 'system';
@@ -47,12 +48,24 @@ function Header() {
                 {/* EC */}
               </Link>
             </div>
-            <ul>
-                <Link to={"/"}><li>Home</li></Link>
-                <Link to={"/projects"}><li>Projects</li></Link>
-                <Link to={"/resume"}><li>Resume</li></Link>
-                <Link to={"/contact"}><li>Contact</li></Link>
-            </ul>
+            <div className='nav-menu' id='header-menu' data-open={isMenuOpen}>
+              <ul>
+                  <Link to={"/"} onClick={() => setIsMenuOpen(false)}><li>Home</li></Link>
+                  <Link to={"/projects"} onClick={() => setIsMenuOpen(false)}><li>Projects</li></Link>
+                  <Link to={"/resume"} onClick={() => setIsMenuOpen(false)}><li>Resume</li></Link>
+                  <Link to={"/contact"} onClick={() => setIsMenuOpen(false)}><li>Contact</li></Link>
+              </ul>
+            </div>
+            <button
+              className='menu-toggle'
+              type='button'
+              aria-expanded={isMenuOpen}
+              aria-controls='header-menu'
+              aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+            >
+              {isMenuOpen ? <XIcon size={24} weight="bold" /> : <ListIcon size={24} weight="bold" />}
+            </button>
             <button
               className='dark-mode-btn'
               onClick={cycleTheme}

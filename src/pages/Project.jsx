@@ -126,6 +126,20 @@ function Project() {
                         </div>
 
                         {project.article_markdown && (
+                            <nav className='project-toc'>
+                                <ol>
+                                    <span className='toc-heading'>TABLE OF CONTENTS</span>
+                                    {headings.map((h) => (
+                                        <li key={h.id} className={`level-${h.level}`}>
+                                        <a href={`#${h.id}`}>{h.text}</a>
+                                        </li>
+                                    ))}
+                                </ol>
+                                <a href="#top" className='top-btn'>Back to top <ArrowUpIcon /></a>
+                            </nav>
+                        )}
+
+                        {project.article_markdown && (
                             <article className='project-article' ref={articleRef}>
                                 <Markdown rehypePlugins={[rehypeSlug, rehypeHighlight]}>{project.article_markdown}</Markdown>
                             </article>
