@@ -31,6 +31,10 @@ My personal portfolio for sharing selected projects and documenting how they wer
 - Phosphor Icons and Google Fonts
 - React Markdown with rehype-slug and rehype-highlight
 
+## Deployment
+
+GitHub Actions builds the site with Vite and deploys the generated `dist` directory to GitHub Pages. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+
 ## Find me
 
 - **Website:** [creightoneli.github.io](https://creightoneli.github.io/)
