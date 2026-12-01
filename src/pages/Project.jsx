@@ -5,7 +5,7 @@ import projects, { toProjectSlug } from '../data/projects';
 import Markdown from 'react-markdown';
 import rehypeSlug from 'rehype-slug';
 import rehypeHighlight from 'rehype-highlight';
-import bannerFallback from '../assets/branding/BGProjectBanner.png'
+import fallbackBanner from '../assets/branding/BGProjectBanner.png'
 import faviconFallback from '../assets/branding/BGProjectLogo.png'
 import 'highlight.js/styles/atom-one-dark.css'; // css for code snippets
 
@@ -63,19 +63,19 @@ function Project() {
                 </Link>
 
                 <div className='banner-container'>
-                {project.banner_url ? (
                     <img
                         className="project-detail-banner"
-                        src={project.banner_url}
-                        alt={`${project.name} preview`}
+                        src={project.banner_url || fallbackBanner}
+                        alt={`${project.name} banner`}
+
+                        data-fallback-applied={project.banner_url ? undefined : 'true'}
+                        onError={(event) => {
+                            if (event.currentTarget.dataset.fallbackApplied !== 'true') {
+                                event.currentTarget.dataset.fallbackApplied = 'true';
+                                event.currentTarget.src = fallbackBanner;
+                            }
+                        }}
                     />
-                ) :
-                    <img
-                        className="project-detail-banner"
-                        src={bannerFallback}
-                        alt={`${project.name} preview`}
-                    />
-                }
                 </div>
 
                 <div className='content-container'>

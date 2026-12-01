@@ -178,7 +178,7 @@ const projects = [
     start_date: '2024',
     end_date: '',
     summary: 'I love playing card games. So, I decided to challenge myself to create one of these games for the web.',
-    banner_url: 'https://creightoneli.github.io/images/projects/blackjack.png',
+    banner_url: 'https://raw.githubusercontent.com/CreightonEli/Blackjack/refs/heads/main/images/assets/desktopScreenshot.png',
     favicon_url: blackjackLogo,
     article_markdown: blackjackMarkdown,
     github_url: 'https://github.com/CreightonEli/Blackjack',
