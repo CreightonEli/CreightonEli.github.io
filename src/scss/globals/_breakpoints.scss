@@ -1,0 +1,226 @@
+@media (max-width: 1120px) { // laptop
+    // 
+    // home
+    // 
+    section {
+        flex-direction: column;
+    }
+    .home-text {
+        max-width: 100%;
+        margin: auto;
+    }
+    .intro-title {
+        text-align: center;
+    }
+    .intro-summary p {
+        margin: 16px auto;
+        max-width: 500px;
+        justify-content: center;
+        text-align: center;
+    }
+    .home-hero-container {
+        margin: auto;
+    }
+    .button-container {
+        gap: 16px;
+        justify-content: center;
+    }
+    .button-container a {
+        margin: 0;
+    }
+    .home-hero-container div.home-hero {
+        padding: 21px 0;
+    }
+    .home-hero .product-card {
+        top: 16px;
+        left: -8px;
+        margin: auto;
+    }
+    .home-hero .dev-card {
+        top: -16px;
+        left: 8px;
+        margin: auto;
+    }
+
+    // 
+    // Projects
+    // 
+    .project-list {
+        gap: 16px 0;
+    }
+    article.project-card {
+        max-width: 48%;
+    }
+
+    // 
+    // Resume
+    // 
+    .resume-container .resume-top {
+        flex-direction: column;
+    }
+    .resume-container .resume-top span {
+        margin: auto auto 0 0;
+    }
+
+    // 
+    // Contact
+    // 
+    .contact-top {
+        gap: 20px;
+    }
+    .contact-top .card {
+        max-width: none;
+    }
+
+}
+
+@media (max-width: 730px) { // Tablet
+    // 
+    // Project
+    // 
+    .project-controls {
+        flex-direction: column;
+    }
+    
+    .project-filters {
+        margin: 0 auto 0 0;
+    }
+
+    .project-sort-button {
+        margin: 0 auto 0 0;
+    }
+
+    article.project-card {
+        max-width: 100%;
+    }
+
+    // 
+    // Project Page
+    // 
+    .project-page .content-container {
+        flex-direction: column;
+    }
+    
+    .project-page .content > .project-toc {
+        min-width: 100%;
+        position: relative;
+        top: 0;
+        border-radius: 16px;
+        display: flex;
+    }
+    .content > .project-toc .top-btn {
+        display: none;
+    }
+
+    .project-page .content-container > .project-toc {
+        min-width: 100%;
+        position: relative;
+        top: 0;
+        background-color: var(--header-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        box-shadow: 0 0 50px rgba(0, 0, 0, 0.0470588235);
+    }
+
+    .project-page .content-container > .project-toc ol {
+        display: none;
+    }
+
+    // .content-container > .project-toc .top-btn {
+    //     color: var(--header-bg);
+    // }
+    // .content-container > .project-toc .top-btn:hover {
+    //     color: var(--header-bg);
+    //     filter: brightness(.7);
+    // }
+    
+    // 
+    // Footer
+    // 
+    // .footer-top .text-group {
+    //     max-width: 250px;
+    // }
+
+    .footer-top {
+        flex-direction: column;
+    }
+    .footer-top .link-group {
+        margin: 16px auto 0 0;
+    }
+    .link-group div ul {
+        justify-content: start;
+    }
+
+}
+
+@media (max-width: 500px) { // phone
+    // 
+    // nav
+    // 
+    header nav button.dark-mode-btn {
+        margin-left: 6px;
+    }
+        header nav {
+        align-items: center;
+    }
+
+    header nav .nav-menu {
+        position: absolute;
+        top: calc(100% + 8px);
+        left: -1px;
+        right: -1px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 8px;
+        background-color: var(--header-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 20px;
+        box-shadow: 0 0 30px #00000014;
+        box-sizing: border-box;
+        max-width: 150px;
+        margin: 0 0 0 auto;
+        animation: fade-in 355ms ease-in-out;
+    }
+
+    header nav .nav-menu[data-open='true'] {
+        display: flex;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        margin: 0;
+        gap: 4px;
+    }
+
+    header nav ul li {
+        padding: 8px 16px;
+    }
+
+    header nav button.menu-toggle {
+        display: flex;
+        flex: 0 0 40px;
+        margin-left: auto;
+    }
+
+    // 
+    // Home
+    // 
+    .intro-title > h1 {
+        font-size: 5rem;
+    }
+
+    // 
+    // Contact
+    // 
+    .contact-bottom .logo {
+        display: none;
+    }
+
+    // 
+    // Footer
+    // 
+    .footer-bottom span.text-right {
+        display: none;
+    }
+}
