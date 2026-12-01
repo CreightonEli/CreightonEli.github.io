@@ -344,6 +344,10 @@ header nav ul li:hover {
     color: var(--primary-text);
     background-color: var(--nav-btn-hover);
 }
+header nav ul a.active li {
+    color: var(--primary-text);
+    background-color: var(--nav-btn-hover);
+}
 
 header nav button.dark-mode-btn {
     display: flex;
@@ -426,6 +430,13 @@ footer {
     font-weight: 600;
 }
 
+.text-group span svg {
+    font-size: 26px;
+    margin: auto 6px -6px 0;
+    color: var(--highlight);
+    transform: rotate(-8deg);
+}
+
 .text-group p {
     color: var(--secondary-text);
 }
@@ -445,6 +456,9 @@ footer {
     margin: 0 0 20px auto;
     padding: 0;
     justify-content: end;
+}
+.link-group .link-top ul {
+    margin: 4px 0 20px auto;
 }
 
 .link-group div ul li {
@@ -476,6 +490,13 @@ footer {
 .footer-bottom span.text-right {
     margin: 0 0 0 auto;
     text-align: right;
+}
+
+.footer-bottom span.text-right svg {
+    font-size: 24px;
+    margin: auto 0 -5px 3px;
+    color: var(--scss-color);
+    transform: rotate(8deg);
 }
 
 // 

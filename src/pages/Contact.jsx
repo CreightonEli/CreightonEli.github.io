@@ -44,7 +44,7 @@ function Contact() {
           <div className="card">
             <div className="card-text">
               <h2>Email</h2>
-              <a href="mailto:elijahcreighton@gmail.com">
+              <a href="mailto:elijahcreighton+portfolio@gmail.com">
                 <img src={mailPFP} alt="Gmail profile picture" />
                 <h3>elijahcreighton@gmail.com <ArrowSquareOutIcon weight='bold' /></h3>
               </a>

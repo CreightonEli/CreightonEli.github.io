@@ -1,5 +1,5 @@
 // Nav bar for the website
-import { Link } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import { SunIcon, MoonIcon, DesktopIcon, ListIcon, XIcon } from '@phosphor-icons/react';
 import { useState, useEffect } from 'react';
 import logoSrc from '../assets/branding/logo.gif'
@@ -50,10 +50,10 @@ function Header() {
             </div>
             <div className='nav-menu' id='header-menu' data-open={isMenuOpen}>
               <ul>
-                  <Link to={"/"} onClick={() => setIsMenuOpen(false)}><li>Home</li></Link>
-                  <Link to={"/projects"} onClick={() => setIsMenuOpen(false)}><li>Projects</li></Link>
-                  <Link to={"/resume"} onClick={() => setIsMenuOpen(false)}><li>Resume</li></Link>
-                  <Link to={"/contact"} onClick={() => setIsMenuOpen(false)}><li>Contact</li></Link>
+                  <NavLink to="/" end onClick={() => setIsMenuOpen(false)}><li>Home</li></NavLink>
+                  <NavLink to="/projects" onClick={() => setIsMenuOpen(false)}><li>Projects</li></NavLink>
+                  <NavLink to="/resume" onClick={() => setIsMenuOpen(false)}><li>Resume</li></NavLink>
+                  <NavLink to="/contact" onClick={() => setIsMenuOpen(false)}><li>Contact</li></NavLink>
               </ul>
             </div>
             <button

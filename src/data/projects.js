@@ -25,6 +25,7 @@ import sillySoundAppBanner from '../assets/projects/silly-sound-app/sillySoundAp
 import iatvBanner from '../assets/projects/iatv/iatvBanner.png'
 import terminalSweeperBanner from '../assets/projects/terminal-sweeper/terminalSweeperBanner.png'
 import nullflixBanner from '../assets/projects/nullflix/nullflixBanner.png'
+import porfolioBanner from '../assets/projects/portfolio/landscapeLight.png'
 
 // markdown file imports
 import qrCodeComponentMarkdown from '../content/qrCodeComponent.md?raw'
@@ -36,6 +37,7 @@ import ipTrackerMarkdown from '../content/ipTracker.md?raw'
 import launchCountdownMarkdown from '../content/launchCountdown.md?raw'
 import contactFormMarkdown from '../content/contactForm.md?raw'
 import nullflixMarkdown from '../content/nullflix.md?raw'
+import portfolioMarkdown from '../content/portfolio.md?raw'
 
 export function toProjectSlug(name) {
   return name
@@ -54,9 +56,9 @@ const projects = [
     start_date: '2023',
     end_date: 'PRESENT',
     summary: 'I utilized my skills with HTML, CSS, and JavaScript to develop my own online portfolio where I can better showcase my work. I plan for this site to be steadily built upon as I continue to grow my knowledge of this field.',
-    banner_url: null,
-    favicon_url: '',
-    article_markdown: null,
+    banner_url: porfolioBanner,
+    favicon_url: null,
+    article_markdown: portfolioMarkdown,
     github_url: 'https://github.com/CreightonEli/CreightonEli.github.io',
     live_site_url: 'https://creightoneli.github.io/',
     category: 'UI & components',

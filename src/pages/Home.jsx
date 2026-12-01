@@ -23,7 +23,7 @@ function Home() {
               </div>
               
               <div className="intro-summary">
-                <p>I design and build thoughtful digital experiences that turn complex ideas into useful products.</p>
+                <p>I design and develop thoughtful digital experiences that turn complex ideas into useful products.</p>
               </div>
               
             </div>

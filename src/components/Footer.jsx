@@ -1,5 +1,6 @@
 // Footer for the website
 import { Link } from 'react-router-dom';
+import { HeartIcon, MoonStarsIcon } from '@phosphor-icons/react';
 
 function Footer() {
     return (
@@ -7,9 +8,9 @@ function Footer() {
             <div className='footer-top'>
                 <div className='text-group'>
                     <span>
-                        Elijah Creighton
+                        <MoonStarsIcon weight='bold' /> Elijah Creighton
                     </span>
-                    <p>Building digital products with clarity, care, and a little personality.</p>
+                    <p>Building thoughtful digital products, useful tools, and some well-crafted fun.</p>
 
                 </div>
                 <div className='link-group'>
@@ -31,7 +32,7 @@ function Footer() {
             </div>
             <div className='footer-bottom'>
                 <span className='text-left'>© 2026 ELIJAH CREIGHTON</span>
-                <span className='text-right'>DESIGNED WITH INTENT</span>
+                <span className='text-right'>DESIGNED WITH <HeartIcon weight='fill'/></span>
             </div>
         </footer>
     )
