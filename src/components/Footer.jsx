@@ -24,8 +24,8 @@ function Footer() {
                     </div>
                     <div className='link-bottom'>
                         <ul>
-                            <li><a href="">GitHub</a></li>
-                            <li><a href="">LinkedIn</a></li>
+                            <li><a href="https://github.com/CreightonEli" target='_blank' >GitHub</a></li>
+                            <li><a href="https://linkedin.com/in/creightone" target='_blank' >LinkedIn</a></li>
                         </ul>
                     </div>
                 </div>
